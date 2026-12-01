@@ -1,0 +1,22 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Lab01_03
+{
+    public class Student : Person
+    {
+        public double DiemTB { get; set; }
+        public string? SoDienThoai { get; set; }
+        public Student(string maSo, string hoTen, string khoa, double diemTB, string? soDienThoai = null)
+            : base(maSo, hoTen, khoa)
+        {
+            DiemTB = diemTB;
+            SoDienThoai = soDienThoai;
+        }
+        public override string ToString()
+        {
+            return $"MaSo: {MaSo}, HoTen: {HoTen}, Khoa: {Khoa}, DiemTB: {DiemTB}, SoDienThoai: {SoDienThoai}";
+        }
+    }
+}

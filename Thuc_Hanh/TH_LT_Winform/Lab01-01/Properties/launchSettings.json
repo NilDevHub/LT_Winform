@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    },
+    "Lab01-01": {
+      "commandName": "Project",
+      "hotReloadEnabled": true
+    }
+  }
+}
