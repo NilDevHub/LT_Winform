@@ -485,7 +485,3 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
-Lab01_02/obj/Debug/net10.0/*
-Lab01_02/obj/*.nuget.*
-Lab01_02/obj/project.assets.json
-Lab01_02/obj/project.nuget.cache
