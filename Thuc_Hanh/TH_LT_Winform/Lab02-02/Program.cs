@@ -1,4 +1,4 @@
-namespace WinFormsApp1
+namespace Lab02_02
 {
     internal static class Program
     {
