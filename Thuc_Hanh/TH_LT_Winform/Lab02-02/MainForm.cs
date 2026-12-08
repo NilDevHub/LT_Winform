@@ -127,7 +127,7 @@ namespace Lab02_02
                 }
             }
 
-            MessageBox.Show("Vui lòng chọn sinh viên cần xóa.");
+            MessageBox.Show("Vui lòng chọn sinh viên cần xóa");
         }
 
         private void btnLamMoi_Click(object sender, EventArgs e)

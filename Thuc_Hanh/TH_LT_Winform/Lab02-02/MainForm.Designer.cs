@@ -183,11 +183,12 @@
             // cboKhoa
             // 
             cboKhoa.FormattingEnabled = true;
-            cboKhoa.Items.AddRange(new object[] { "Công nghệ thông tin", "Quản tirj kinh doanh", "Kỹ thuật Công trình", "Ngôn ngữ Anh", "Dược" });
+            cboKhoa.Items.AddRange(new object[] { "Công nghệ thông tin", "Quản trị kinh doanh", "Kỹ thuật Công trình", "Ngôn ngữ Anh", "Dược" });
             cboKhoa.Location = new Point(69, 112);
             cboKhoa.Name = "cboKhoa";
             cboKhoa.Size = new Size(150, 23);
             cboKhoa.TabIndex = 4;
+            cboKhoa.Text = "Công nghệ thông tin";
             // 
             // btnThem
             // 
@@ -289,6 +290,7 @@
             // dgvSinhVien
             // 
             dgvSinhVien.AllowUserToAddRows = false;
+            dgvSinhVien.AllowUserToDeleteRows = false;
             dgvSinhVien.AllowUserToResizeColumns = false;
             dgvSinhVien.AllowUserToResizeRows = false;
             dataGridViewCellStyle1.BackColor = Color.White;

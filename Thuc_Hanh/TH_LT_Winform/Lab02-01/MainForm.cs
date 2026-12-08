@@ -77,7 +77,12 @@ namespace Lab02_01
             }
             else
             {
-                lstLichSu.Items.Clear();
+                DialogResult kq = MessageBox.Show($"Xác nhập xoá lịch sử", "Xác nhận xoá", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                if (kq == DialogResult.Yes)
+                {
+                    lstLichSu.Items.Clear();
+                    return;
+                }
             }
         }
     }
