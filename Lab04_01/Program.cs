@@ -1,4 +1,4 @@
-namespace Lab03_01
+namespace Lab04_01
 {
     internal static class Program
     {

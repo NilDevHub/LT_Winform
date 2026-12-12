@@ -2,4 +2,5 @@
   <Project Path="Lab01_02/Lab01_02.csproj" Id="995ecc6a-2c23-460d-ab89-b6dd124cf0fe" />
   <Project Path="Lab02-01/Lab02-01.csproj" Id="b517ee9c-20bc-4382-abe1-e779661a5b67" />
   <Project Path="Lab03-01/Lab03-01.csproj" Id="eb256e7c-4f05-4e73-bdf7-0e28d2e2ed79" />
+  <Project Path="Lab04_01/Lab04-01.csproj" />
 </Solution>
