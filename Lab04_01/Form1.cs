@@ -44,6 +44,7 @@ namespace Lab04_01
         {
             await TaiDanhSach();
         }
+
         // ===== Chọn dòng -> hiển thị lên ô nhập liệu ===== 
         private void dgvSinhVien_SelectionChanged(object sender, EventArgs e)
         {
