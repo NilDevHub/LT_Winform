@@ -132,8 +132,10 @@
             dgvSinhVien.Location = new Point(12, 117);
             dgvSinhVien.Name = "dgvSinhVien";
             dgvSinhVien.RowHeadersVisible = false;
+            dgvSinhVien.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvSinhVien.Size = new Size(510, 132);
             dgvSinhVien.TabIndex = 3;
+            dgvSinhVien.SelectionChanged += dgvSinhVien_SelectionChanged;
             // 
             // lblTrangThai
             // 
