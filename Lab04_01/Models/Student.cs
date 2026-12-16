@@ -14,6 +14,7 @@ namespace Lab04_01.Models
         {
             return $"{Id} - {FullName} - {Grade}";
         }
+        public Class? Class { get; set; }
 
         public async Task ThemSinhVienAsync(string hoTen, double diem)
         {

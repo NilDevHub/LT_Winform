@@ -10,6 +10,8 @@ namespace Lab04_01
     {
         public DbSet<Student> Students { get; set; }
 
+        public DbSet<Class> Classes { get; set; }
+
         protected override void OnConfiguring(DbContextOptionsBuilder
  optionsBuilder)
         {
