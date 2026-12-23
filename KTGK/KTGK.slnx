@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="QuanLyGiaoDich.BLL/QuanLyGiaoDich.BLL.csproj" />
+  <Project Path="QuanLyGiaoDich.DAL/QuanLyGiaoDich.DAL.csproj" />
+  <Project Path="QuanLyGiaoDich.GUI/QuanLyGiaoDich.GUI.csproj" Id="462a84ad-96d1-421e-a40e-bd5634aed11d" />
+</Solution>
