@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="QRCoder.BLL/QuanLySinhVien.BLL.csproj" />
+  <Project Path="QRCoder.DAL/QuanLySinhVien.DAL.csproj" />
+  <Project Path="QRCoder.GUI/QuanLySinhVien.GUI.csproj" />
+</Solution>
