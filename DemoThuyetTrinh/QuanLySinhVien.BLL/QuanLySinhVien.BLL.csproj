@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\QuanLySinhVien.DAL\QuanLySinhVien.DAL.csproj" />
+  </ItemGroup>
+
 </Project>

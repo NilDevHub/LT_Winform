@@ -1,14 +1,16 @@
-﻿using Microsoft.EntityFrameworkCore;
-using QuanLySinhVien.DAL.Models;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using QuanLySinhVien.DAL.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace QuanLySinhVien.DAL
 {
-    internal class QuanLySinhVienDbContext : DbContext
+    public class QuanLySinhVienDbContext : DbContext
     {
-        public DbSet<SinhVien> SinhViens { get; set; }
+        public DbSet<SinhVien> SinhViens => Set<SinhVien>();
+        public DbSet<Khoa> Khoas => Set<Khoa>();
+        public DbSet<ChuyenNganh> ChuyenNganhs => Set<ChuyenNganh>();
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
