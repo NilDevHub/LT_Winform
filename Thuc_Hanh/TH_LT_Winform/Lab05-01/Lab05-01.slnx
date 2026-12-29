@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="QuanLySinhVien.BLL/QuanLySinhVien.BLL.csproj">
+    <BuildDependency Project="QuanLySinhVien.DAL/QuanLySinhVien.DAL.csproj" />
+  </Project>
+  <Project Path="QuanLySinhVien.DAL/QuanLySinhVien.DAL.csproj" />
+  <Project Path="QuanLySinhVien.GUI/QuanLySinhVien.GUI.csproj" />
+</Solution>
