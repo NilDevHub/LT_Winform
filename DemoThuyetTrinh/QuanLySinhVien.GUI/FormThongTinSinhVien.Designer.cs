@@ -1,6 +1,6 @@
 namespace QuanLySinhVien.GUI
 {
-    partial class ThongTinSinhVien
+    partial class FormThongTinSinhVien
     {
         /// <summary>
         ///  Required designer variable.
@@ -263,7 +263,7 @@ namespace QuanLySinhVien.GUI
             btnDong.UseVisualStyleBackColor = false;
             btnDong.Click += btnDong_Click;
             // 
-            // ThongTinSinhVien
+            // FormThongTinSinhVien
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -277,7 +277,7 @@ namespace QuanLySinhVien.GUI
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
-            Name = "ThongTinSinhVien";
+            Name = "FormThongTinSinhVien";
             StartPosition = FormStartPosition.CenterParent;
             Text = "Thông Tin Sinh Viên";
             grpThongTin.ResumeLayout(false);
